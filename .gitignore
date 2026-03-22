@@ -1,0 +1,7 @@
+.env
+/ytvenv
+data/
+*.csv
+data_csv_folder/
+__pycache__/
+*.pyc
